@@ -1,5 +1,6 @@
-// Load environment variables
+
 require("dotenv").config();
+console.log("DEBUG MONGO_URI:", process.env.MONGO_URI);
 
 // Import required modules
 const express = require("express");
